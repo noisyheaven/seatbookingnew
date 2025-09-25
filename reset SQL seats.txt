@@ -1,0 +1,21 @@
+🧹 If You Really Want to Start Fresh
+Delete all bookings:
+sql
+
+
+1
+DELETE FROM bookings;
+Free all seats:
+sql
+
+
+1
+UPDATE seats SET status = 'available';
+Reset auto-increment:
+sql
+
+
+1
+ALTER TABLE bookings AUTO_INCREMENT = 1;
+Delete all receipts (in /receipts/ folder)
+✅ Now you’re truly back to zero.
